@@ -1,0 +1,15 @@
+# Backend requirements for AI-First CRM HCP Log Interaction Module
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+SQLAlchemy[asyncio]==2.0.29
+asyncpg==0.29.0
+alembic==1.13.1
+pydantic==2.13.2
+python-dotenv==1.0.1
+langgraph==1.1.8
+langchain-core==1.3.0
+langsmith==0.7.32
+groq==0.5.0
+httpx==0.27.0
+psycopg2-binary==2.9.9
+aiosqlite==0.20.0
